@@ -9,8 +9,8 @@ line and its character count so the cap can be checked by eye.
 from pathlib import Path
 
 ENTRY = (
-    "Grind 100 g coffee coarse as raw sugar, add 800 g cold water, "
-    "steep 16 hours in the fridge, strain twice, dilute 1 to 3. "
+    "Grind 100 g coffee as coarse as raw sugar, add 800 g cold water, "
+    "steep 16 hours in the fridge, strain twice, dilute 1 part to 3. "
     "A pinch of salt in the grounds kills bitterness."
 )
 
@@ -18,7 +18,7 @@ MAX_CHARS = 180
 
 # Tokens the brief asks for: coffee mass, water mass, grind cue, steep time,
 # dilution ratio and the anti bitterness secret.
-REQUIRED = ("100 g coffee", "800 g cold water", "coarse", "16 hours", "1 to 3", "salt")
+REQUIRED = ("100 g coffee", "800 g cold water", "coarse", "16 hours", "1 part to 3", "salt")
 
 
 def check_entry(text: str) -> None:

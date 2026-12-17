@@ -8,9 +8,9 @@ My entry for the make.fun contest `u-bryanphan-the-3-minute-barista-cold-brew-b7
 
 ## The entry
 
-> Grind 100 g coffee coarse as raw sugar, add 800 g cold water, steep 16 hours in the fridge, strain twice, dilute 1 to 3. A pinch of salt in the grounds kills bitterness.
+> Grind 100 g coffee as coarse as raw sugar, add 800 g cold water, steep 16 hours in the fridge, strain twice, dilute 1 part to 3. A pinch of salt in the grounds kills bitterness.
 
-169 characters, cap is 180.
+177 characters, cap is 180.
 
 ## Run it
 
