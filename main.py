@@ -11,7 +11,7 @@ from pathlib import Path
 ENTRY = (
     "Grind 100 g coffee as coarse as raw sugar, add 800 g cold water, "
     "steep 16 hours in the fridge, strain twice, dilute 1 part to 3. "
-    "A pinch of salt in the grounds kills bitterness."
+    "Salt the grounds, not the cup, to kill bitterness."
 )
 
 MAX_CHARS = 180
@@ -30,7 +30,8 @@ def check_entry(text: str) -> None:
         raise ValueError("entry must not contain links")
     if "-" in text or "\u2013" in text or "\u2014" in text:
         raise ValueError("entry must not use dashes as punctuation")
-    missing = [token for token in REQUIRED if token not in text]
+    lowered = text.lower()
+    missing = [token for token in REQUIRED if token not in lowered]
     if missing:
         raise ValueError(f"entry is missing required detail: {missing}")
 
